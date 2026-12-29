@@ -7,7 +7,7 @@ class DeviceBroker {
     }
 
     fun release(devices: Collection<Device>) {
-        TODO("Make a network request to release release devices to make it available for others")
+        TODO("Make a network request to release devices to make it available for others")
     }
 
     class Device(
