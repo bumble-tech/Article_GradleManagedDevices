@@ -97,7 +97,7 @@ internal class AdbRunner(
         override fun getDensity(): Int =
             synchronized(dadb) {
                 dadb
-                    .shell("getptop ${IDevice.PROP_DEVICE_DENSITY}")
+                    .shell("getprop ${IDevice.PROP_DEVICE_DENSITY}")
                     .output
                     .toIntOrNull()
                     ?: dadb
